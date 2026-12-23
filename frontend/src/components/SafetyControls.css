@@ -1,0 +1,290 @@
+.afa-safety-control {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.afa-safety-text-button,
+.afa-safety-manage-button {
+  min-height: 36px;
+  padding: 0 11px;
+  border: 1px solid #e6e1d9;
+  border-radius: 9px;
+  background: #fff;
+  color: #514a40;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.afa-safety-text-button.danger {
+  border-color: #e8d5d1;
+  color: #963f36;
+}
+
+.afa-safety-backdrop {
+  position: fixed;
+  z-index: 120;
+  inset: 0;
+  display: grid;
+  overflow: auto;
+  place-items: center;
+  padding: 20px;
+  background: rgb(20 18 15 / 58%);
+}
+
+.afa-safety-dialog {
+  position: relative;
+  width: min(100%, 480px);
+  padding: 26px;
+  border: 1px solid #e8e1d6;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 25px 80px rgb(0 0 0 / 24%);
+}
+
+.afa-safety-dialog-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 50%;
+  background: #f5f2ec;
+  color: #4a433a;
+  font-size: 23px;
+  cursor: pointer;
+}
+
+.afa-safety-kicker {
+  margin: 0 0 7px;
+  color: #9b7041;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+}
+
+.afa-safety-dialog h2,
+.afa-moderation-heading h1 {
+  margin: 0 0 8px;
+  color: #29251f;
+  font-size: 23px;
+}
+
+.afa-safety-dialog > p:not(.afa-safety-kicker) {
+  margin: 0 0 18px;
+  color: #77716a;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.afa-safety-dialog form,
+.afa-safety-dialog form label {
+  display: grid;
+  gap: 9px;
+}
+
+.afa-safety-dialog form {
+  gap: 14px;
+}
+
+.afa-safety-dialog label,
+.afa-moderation-report label {
+  color: #514a40;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.afa-safety-dialog select,
+.afa-safety-dialog textarea,
+.afa-moderation-report textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #e4ded3;
+  border-radius: 10px;
+  background: #fff;
+  color: #29251f;
+  font: inherit;
+}
+
+.afa-safety-dialog select {
+  min-height: 42px;
+}
+
+.afa-safety-dialog textarea,
+.afa-moderation-report textarea {
+  resize: vertical;
+}
+
+.afa-safety-dialog-actions,
+.afa-moderation-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 9px;
+}
+
+.afa-safety-dialog-actions button,
+.afa-moderation-actions button,
+.afa-moderation-heading > button,
+.afa-blocked-user button {
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid #e4ded3;
+  border-radius: 9px;
+  background: #fff;
+  color: #3a342d;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.afa-safety-dialog-actions button[type="submit"],
+.afa-moderation-actions button:last-child {
+  border-color: #28241e;
+  background: #28241e;
+  color: #fff;
+}
+
+.afa-safety-dialog-actions button:disabled,
+.afa-moderation-actions button:disabled,
+.afa-blocked-user button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.afa-safety-error,
+.afa-safety-notice {
+  color: #9b3e34;
+  font-size: 11px;
+}
+
+.afa-safety-notice {
+  color: #39734b;
+}
+
+.afa-blocked-accounts {
+  margin: 20px 0;
+}
+
+.afa-blocked-list {
+  display: grid;
+  gap: 10px;
+  margin-top: 12px;
+  padding: 16px;
+  border: 1px solid #e8e4dc;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.afa-blocked-list h3 {
+  margin: 0;
+  font-size: 14px;
+}
+
+.afa-blocked-list p {
+  margin: 0;
+  color: #77716a;
+  font-size: 12px;
+}
+
+.afa-blocked-user {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #eeeae2;
+  color: #514a40;
+  font-size: 12px;
+}
+
+.afa-moderation-page {
+  display: grid;
+  align-content: start;
+  gap: 18px;
+}
+
+.afa-moderation-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.afa-moderation-heading p:last-child {
+  margin: 0;
+  color: #77716a;
+  font-size: 12px;
+}
+
+.afa-moderation-list {
+  display: grid;
+  gap: 14px;
+}
+
+.afa-moderation-report,
+.afa-moderation-empty {
+  display: grid;
+  gap: 12px;
+  padding: 18px;
+  border: 1px solid #e8e4dc;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.afa-moderation-report h2 {
+  margin: 5px 0;
+  font-size: 16px;
+}
+
+.afa-moderation-report p,
+.afa-moderation-report blockquote {
+  margin: 5px 0;
+  color: #625b52;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.afa-moderation-report blockquote {
+  padding-left: 10px;
+  border-left: 2px solid #d5c29f;
+}
+
+.afa-moderation-type,
+.afa-moderation-report time {
+  color: #8c6b3d;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.afa-moderation-report code {
+  overflow-wrap: anywhere;
+}
+
+.afa-moderation-empty {
+  color: #554d43;
+}
+
+.afa-moderation-empty p {
+  margin: 0;
+  color: #77716a;
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  .afa-safety-dialog {
+    padding: 22px 18px;
+  }
+
+  .afa-moderation-heading {
+    align-items: flex-start;
+  }
+
+  .afa-blocked-user {
+    align-items: flex-start;
+  }
+}

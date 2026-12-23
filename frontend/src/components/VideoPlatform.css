@@ -1,0 +1,1012 @@
+.afa-video-page {
+  display: grid;
+  gap: 24px;
+  padding: clamp(18px, 3vw, 36px);
+  color: #24221f;
+}
+
+.afa-video-page-heading,
+.afa-video-section-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.afa-video-page-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.afa-video-secondary-button {
+  min-height: 42px;
+  padding: 0 16px;
+  border: 1px solid #e4dccd;
+  border-radius: 999px;
+  background: #fff;
+  color: #5f4b2b;
+  font: inherit;
+  font-weight: 750;
+  cursor: pointer;
+  transition: background 160ms ease, border-color 160ms ease, transform 160ms ease;
+}
+
+.afa-video-secondary-button:hover {
+  border-color: #c9b58e;
+  background: #fbf7ef;
+  transform: translateY(-1px);
+}
+
+.afa-video-secondary-button:focus-visible {
+  outline: 2px solid #a77a31;
+  outline-offset: 2px;
+}
+
+.afa-video-page-heading h1,
+.afa-watch-main h1 {
+  margin: 4px 0 8px;
+  color: #25221f;
+  font-size: clamp(28px, 4vw, 42px);
+  line-height: 1.1;
+}
+
+.afa-video-page-heading p,
+.afa-video-muted {
+  margin: 0;
+  color: #77716a;
+  line-height: 1.55;
+}
+
+.afa-video-kicker {
+  margin: 0;
+  color: #9b7041;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+}
+
+.afa-video-primary-button,
+.afa-video-page button,
+.afa-studio-form button,
+.afa-watch-actions button,
+.afa-new-playlist-form button {
+  font: inherit;
+}
+
+.afa-video-primary-button {
+  min-height: 42px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 999px;
+  background: #28231f;
+  color: #fff;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.afa-video-primary-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.afa-video-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.afa-video-filters input,
+.afa-video-filters select,
+.afa-watch-actions select,
+.afa-new-playlist-form input {
+  min-height: 42px;
+  padding: 0 12px;
+  border: 1px solid #e6e1d9;
+  border-radius: 12px;
+  background: #fff;
+  color: #28231f;
+}
+
+.afa-video-filters input {
+  width: min(440px, 72vw);
+}
+
+.afa-video-filters button,
+.afa-video-section-heading button,
+.afa-video-state button,
+.afa-video-empty button,
+.afa-studio-upload-item button,
+.afa-watch-actions button,
+.afa-new-playlist-form button {
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid #e5dfd6;
+  border-radius: 11px;
+  background: #fff;
+  color: #3a342d;
+  cursor: pointer;
+}
+
+.afa-video-library-tabs button[aria-pressed="true"] {
+  border-color: #67553a;
+  background: #f2ede4;
+  color: #342b20;
+}
+
+.afa-video-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px 16px;
+}
+
+.afa-video-tile {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.afa-video-thumbnail {
+  position: relative;
+  display: grid;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  place-items: center;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #eee8dd, #d6cab7);
+  color: #8c7657;
+}
+
+.afa-video-thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.afa-video-duration {
+  position: absolute;
+  right: 9px;
+  bottom: 9px;
+  padding: 4px 7px;
+  border-radius: 6px;
+  background: rgb(20 18 16 / 78%);
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.afa-video-tile-copy {
+  display: grid;
+  gap: 4px;
+  padding: 0 2px;
+}
+
+.afa-video-tile-copy strong {
+  overflow: hidden;
+  color: #302b26;
+  font-size: 14px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.afa-video-tile-copy span {
+  overflow: hidden;
+  color: #81796f;
+  font-size: 11px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.afa-reels-page {
+  justify-items: center;
+}
+
+.afa-reels-page .afa-video-page-heading {
+  width: min(100%, 900px);
+}
+
+.afa-reels-feed {
+  display: grid;
+  width: min(100%, 760px);
+  gap: 20px;
+  justify-items: center;
+  scroll-snap-type: y proximity;
+}
+
+.afa-reel-card {
+  position: relative;
+  width: min(100%, 460px);
+  height: min(76vh, 780px);
+  min-height: 520px;
+  overflow: hidden;
+  border-radius: 24px;
+  background: #171615;
+  color: #fff;
+  scroll-snap-align: start;
+}
+
+.afa-reel-card > .afa-video-player,
+.afa-reel-card > .afa-video-player video {
+  width: 100%;
+  height: 100%;
+}
+
+.afa-reel-card > .afa-video-player video {
+  object-fit: cover;
+}
+
+.afa-reel-scrim {
+  position: absolute;
+  inset: 30% 0 0;
+  pointer-events: none;
+  background: linear-gradient(transparent, rgb(0 0 0 / 76%));
+}
+
+.afa-reel-copy {
+  position: absolute;
+  z-index: 1;
+  right: 78px;
+  bottom: 24px;
+  left: 20px;
+  display: grid;
+  justify-items: start;
+  gap: 8px;
+}
+
+.afa-video-creator {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.afa-video-avatar {
+  display: inline-grid;
+  width: 34px;
+  height: 34px;
+  overflow: hidden;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid rgb(255 255 255 / 55%);
+  border-radius: 50%;
+  background: #d7b783;
+  color: #392b1b;
+}
+
+.afa-video-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.afa-reel-copy h2,
+.afa-reel-copy p {
+  margin: 0;
+}
+
+.afa-reel-copy h2 {
+  font-size: 20px;
+}
+
+.afa-reel-copy p {
+  max-width: 38ch;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.afa-reel-copy .afa-reel-stats {
+  color: rgb(255 255 255 / 82%);
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.afa-video-hashtags {
+  color: #f0d4a9;
+}
+
+.afa-reel-follow,
+.afa-reel-requested {
+  position: absolute;
+  top: 2px;
+  left: 170px;
+  padding: 5px 11px;
+  border: 1px solid rgb(255 255 255 / 70%);
+  border-radius: 999px;
+  background: rgb(0 0 0 / 24%);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.afa-reel-follow {
+  cursor: pointer;
+}
+
+.afa-reel-requested {
+  color: #f3dfc5;
+}
+
+.afa-reel-actions {
+  position: absolute;
+  z-index: 2;
+  right: 12px;
+  bottom: 84px;
+  display: grid;
+  gap: 15px;
+}
+
+.afa-reel-actions button {
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.afa-reel-actions button span {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border-radius: 50%;
+  background: rgb(0 0 0 / 36%);
+  font-size: 21px;
+}
+
+.afa-reel-actions small {
+  font-size: 10px;
+}
+
+.afa-reel-mute {
+  position: absolute;
+  z-index: 2;
+  top: 14px;
+  right: 14px;
+  padding: 7px 10px;
+  border: 1px solid rgb(255 255 255 / 45%);
+  border-radius: 999px;
+  background: rgb(0 0 0 / 38%);
+  color: #fff;
+  cursor: pointer;
+}
+
+.afa-reel-comments {
+  position: absolute;
+  z-index: 3;
+  inset: auto 64px 14px 14px;
+  max-height: 56%;
+  overflow: auto;
+  padding: 12px;
+  border-radius: 16px;
+  background: #fff;
+  color: #27231f;
+}
+
+.afa-video-action-message {
+  position: absolute;
+  z-index: 3;
+  top: 54px;
+  right: 12px;
+  max-width: 70%;
+  padding: 7px 10px;
+  border-radius: 10px;
+  background: rgb(0 0 0 / 62%);
+  color: #fff;
+  font-size: 11px;
+}
+
+.afa-video-player {
+  position: relative;
+  overflow: hidden;
+  background: #121212;
+}
+
+.afa-video-player video {
+  display: block;
+  width: 100%;
+  max-height: 75vh;
+  background: #111;
+}
+
+.afa-video-player-error {
+  position: absolute;
+  inset: auto 12px 12px;
+  margin: 0;
+  padding: 9px 12px;
+  border-radius: 10px;
+  background: rgb(20 18 16 / 82%);
+  color: #fff;
+  font-size: 12px;
+}
+
+.afa-watch-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(240px, 320px);
+  gap: 24px;
+  padding: 24px;
+}
+
+.afa-watch-main {
+  min-width: 0;
+}
+
+.afa-watch-main > .afa-video-player {
+  aspect-ratio: 16 / 9;
+  border-radius: 16px;
+}
+
+.afa-watch-main > .afa-video-player video {
+  width: 100%;
+  height: 100%;
+  max-height: 72vh;
+  object-fit: contain;
+}
+
+.afa-video-back {
+  margin-bottom: 12px;
+  padding: 7px 0;
+  border: 0;
+  background: transparent;
+  color: #74644f;
+  font: inherit;
+  cursor: pointer;
+}
+
+.afa-watch-creator-row,
+.afa-watch-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.afa-watch-creator-row {
+  padding: 10px 0 14px;
+  color: #7d756b;
+  font-size: 12px;
+}
+
+.afa-watch-creator-row .afa-video-creator {
+  margin-right: auto;
+  color: #302b26;
+}
+
+.afa-watch-actions {
+  padding-bottom: 16px;
+  border-bottom: 1px solid #eee8df;
+}
+
+.afa-watch-actions form {
+  display: flex;
+  gap: 6px;
+}
+
+.afa-watch-description {
+  white-space: pre-wrap;
+  color: #514a42;
+  line-height: 1.6;
+}
+
+.afa-watch-comments {
+  margin-top: 24px;
+}
+
+.afa-watch-comments h2,
+.afa-related-videos h2,
+.afa-video-section-heading h2 {
+  margin: 0 0 14px;
+  color: #2a2621;
+  font-size: 18px;
+}
+
+.afa-watch-comments h2 span {
+  color: #8a8074;
+  font-size: 13px;
+}
+
+.afa-related-videos {
+  min-width: 0;
+}
+
+.afa-related-video {
+  display: grid;
+  width: 100%;
+  grid-template-columns: 125px minmax(0, 1fr);
+  gap: 10px;
+  margin-bottom: 12px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.afa-related-video .afa-video-thumbnail {
+  border-radius: 10px;
+}
+
+.afa-related-video > span:last-child {
+  display: grid;
+  align-content: start;
+  gap: 6px;
+}
+
+.afa-related-video strong {
+  display: -webkit-box;
+  overflow: hidden;
+  color: #342f28;
+  font-size: 12px;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.afa-related-video small {
+  color: #81796f;
+  font-size: 10px;
+}
+
+.afa-video-comments {
+  display: grid;
+  gap: 12px;
+}
+
+.afa-video-comment-list {
+  display: grid;
+  gap: 12px;
+  max-height: 340px;
+  overflow: auto;
+}
+
+.afa-video-comment {
+  padding-bottom: 10px;
+  border-bottom: 1px solid #f0ece7;
+}
+
+.afa-video-comment strong {
+  color: #433c34;
+  font-size: 12px;
+}
+
+.afa-video-comment p {
+  margin: 4px 0;
+  color: #5f574e;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.afa-video-comment time {
+  color: #938b80;
+  font-size: 10px;
+}
+
+.afa-video-comment-form {
+  display: flex;
+  gap: 8px;
+}
+
+.afa-video-comment-form input {
+  min-width: 0;
+  min-height: 38px;
+  flex: 1;
+  padding: 0 10px;
+  border: 1px solid #e6e1d9;
+  border-radius: 10px;
+}
+
+.afa-video-comment-form button {
+  border: 0;
+  border-radius: 10px;
+  background: #302a24;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.afa-video-comment-form button:disabled {
+  opacity: 0.5;
+}
+
+.afa-studio-form {
+  display: grid;
+  gap: 16px;
+  max-width: 900px;
+  padding: clamp(16px, 3vw, 28px);
+  border: 1px solid #ece6dc;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 12px 40px rgb(65 48 28 / 5%);
+}
+
+.afa-studio-form > label,
+.afa-studio-fields label {
+  display: grid;
+  gap: 7px;
+  color: #554d43;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.afa-studio-form input:not([type="checkbox"]),
+.afa-studio-form textarea,
+.afa-studio-form select {
+  width: 100%;
+  min-height: 42px;
+  padding: 10px 12px;
+  border: 1px solid #e6e1d9;
+  border-radius: 11px;
+  background: #fff;
+  color: #302b26;
+  font: inherit;
+}
+
+.afa-studio-form textarea {
+  resize: vertical;
+}
+
+.afa-studio-type-switch {
+  display: inline-flex;
+  gap: 6px;
+  width: fit-content;
+  padding: 4px;
+  border-radius: 999px;
+  background: #f2eee8;
+}
+
+.afa-studio-type-switch button {
+  min-height: 36px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #74695d;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.afa-studio-type-switch button.selected {
+  background: #302a24;
+  color: #fff;
+}
+
+.afa-studio-fields {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.afa-studio-permissions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  color: #5d554c;
+  font-size: 12px;
+}
+
+.afa-studio-permissions label {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.afa-studio-file input {
+  font-size: 12px;
+}
+
+.afa-studio-preview {
+  width: min(100%, 620px);
+  max-height: 360px;
+  border-radius: 12px;
+  background: #161514;
+}
+
+.afa-upload-progress {
+  display: grid;
+  gap: 7px;
+  color: #62594f;
+  font-size: 12px;
+}
+
+.afa-upload-progress > div {
+  display: flex;
+  justify-content: space-between;
+}
+
+.afa-upload-progress progress {
+  width: 100%;
+  accent-color: #9b7041;
+}
+
+.afa-video-error,
+.afa-video-error-box {
+  color: #a1342b;
+  font-size: 12px;
+}
+
+.afa-video-error-box {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  background: #fff0ed;
+}
+
+.afa-video-error-box button {
+  align-self: start;
+  border: 0;
+  background: transparent;
+  color: #8f2f25;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.afa-video-setup-warning {
+  display: grid;
+  gap: 8px;
+  max-width: 900px;
+  padding: 16px 18px;
+  border: 1px solid #e6d3aa;
+  border-radius: 14px;
+  background: #fff9eb;
+  color: #5d4a2d;
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.afa-video-setup-warning strong {
+  color: #40321e;
+  font-size: 14px;
+}
+
+.afa-video-setup-warning p,
+.afa-video-setup-warning ul {
+  margin: 0;
+}
+
+.afa-video-setup-warning ul {
+  display: grid;
+  gap: 4px;
+  padding-left: 20px;
+}
+
+.afa-video-setup-warning code {
+  overflow-wrap: anywhere;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 11px;
+}
+
+.afa-video-success {
+  margin: 0;
+  color: #39734b;
+  font-size: 12px;
+}
+
+.afa-video-state,
+.afa-video-empty {
+  padding: 34px 20px;
+  color: #77716a;
+  text-align: center;
+}
+
+.afa-video-empty {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  border: 1px dashed #ded6ca;
+  border-radius: 18px;
+}
+
+.afa-video-empty strong {
+  color: #342f28;
+}
+
+.afa-video-empty p {
+  margin: 0 0 6px;
+}
+
+.afa-video-end {
+  padding: 10px;
+  text-align: center;
+}
+
+.afa-video-feed-sentinel {
+  height: 1px;
+}
+
+.afa-studio-library {
+  display: grid;
+  gap: 14px;
+  max-width: 900px;
+  margin-top: 12px;
+}
+
+.afa-studio-library-help {
+  max-width: 700px;
+  margin: 6px 0 0;
+  color: #77716a;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.afa-studio-library-help code {
+  margin: 0 3px;
+  overflow-wrap: anywhere;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 11px;
+}
+
+.afa-studio-upload-list {
+  display: grid;
+  gap: 8px;
+}
+
+.afa-studio-upload-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px solid #ece6dc;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.afa-studio-upload-item > div:first-child {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  flex: 1 1 240px;
+}
+
+.afa-studio-upload-item strong {
+  overflow: hidden;
+  color: #302b26;
+  text-overflow: ellipsis;
+}
+
+.afa-studio-upload-item span,
+.afa-studio-upload-item small {
+  color: #827a70;
+  font-size: 11px;
+}
+
+.afa-studio-upload-item small {
+  line-height: 1.45;
+}
+
+.afa-studio-upload-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.afa-studio-upload-item button {
+  min-height: 34px;
+  font-size: 11px;
+}
+
+.afa-studio-upload-item .afa-video-danger-button {
+  color: #9f382e;
+}
+
+.afa-studio-library-preview {
+  flex: 1 1 100%;
+}
+
+.afa-studio-library-preview > .afa-video-player {
+  width: min(100%, 620px);
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+}
+
+.afa-studio-library-preview.reel > .afa-video-player {
+  width: min(100%, 270px);
+  aspect-ratio: 9 / 16;
+}
+
+.afa-studio-library-preview .afa-video-player video {
+  width: 100%;
+  height: 100%;
+  max-height: 65vh;
+  object-fit: contain;
+}
+
+.afa-new-playlist-form {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px 0;
+}
+
+.afa-new-playlist-form label {
+  color: #60584d;
+  font-size: 12px;
+}
+
+@media (max-width: 900px) {
+  .afa-video-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .afa-watch-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .afa-related-videos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .afa-related-videos h2 {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 600px) {
+  .afa-video-page {
+    padding: 16px;
+  }
+
+  .afa-video-page-heading {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .afa-video-page-actions {
+    width: 100%;
+  }
+
+  .afa-video-page-actions > button {
+    flex: 1 1 140px;
+    padding: 0 12px;
+    font-size: 12px;
+  }
+
+  .afa-reel-card {
+    width: 100%;
+    height: min(78vh, 720px);
+    min-height: 500px;
+    border-radius: 18px;
+  }
+
+  .afa-reels-feed {
+    width: 100%;
+  }
+
+  .afa-studio-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .afa-watch-layout {
+    padding: 14px;
+  }
+
+  .afa-related-videos {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .afa-studio-upload-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
